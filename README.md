@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,12&height=220&section=header&text=Livia%20Mayumi&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=%2F%2F%20player%20one%20%C2%B7%20dev%20em%20constru%C3%A7%C3%A3o&descSize=18&descAlignY=60" width="100%" />
+<img src="assets/banner.svg" width="100%" alt="hi human" />
 
 <a href="https://github.com/4ymoon">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=FF1A1A&center=true&vCenter=true&width=520&lines=Hello%2C+world!+%F0%9F%8E%AE;Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Gamer+%C2%B7+Estudiosa+%C2%B7+Sempre+em+n%C3%ADvel+up;while(alive)+%7B+study()%3B+code()%3B+play()%3B+%7D" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=FF1A1A&center=true&vCenter=true&width=520&lines=Hello%2C+world!;Systems+Analysis+and+Development+student;while(alive)+%7B+learn()%3B+code()%3B+play()%3B+%7D" alt="typing" />
 </a>
 
 <br/><br/>
 
-<!-- Troque os links abaixo pelos seus -->
-<a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://instagram.com/SEU-USUARIO"><img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://discord.com/users/SEU-ID"><img src="https://img.shields.io/badge/DISCORD-000000?style=for-the-badge&logo=discord&logoColor=white" /></a>
-<a href="mailto:seuemail@exemplo.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<!-- Replace the links below with your own -->
+<a href="https://www.linkedin.com/in/YOUR-USERNAME"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://instagram.com/YOUR-USERNAME"><img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://discord.com/users/YOUR-ID"><img src="https://img.shields.io/badge/DISCORD-000000?style=for-the-badge&logo=discord&logoColor=white" /></a>
+<a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
@@ -24,19 +24,16 @@
 <tr>
 <td width="62%" valign="top">
 
-Oi! Eu sou a **Livia Mayumi** 👋
-estudante de **Análise e Desenvolvimento de Sistemas**.
+Hi! I'm **Livia Mayumi** 👋
+a **Systems Analysis and Development** student.
 
-Eu amo estudar: cada conceito novo é como desbloquear uma skill nova na árvore de talentos. 🌸
-Gosto de transformar o que aprendo em projetinhos, errar, debugar e tentar de novo, igual boss fight: perde umas vezes, mas aprende o padrão.
-
-Quando não estou codando, provavelmente estou jogando. 🎮
+I love **games**, **computer networks**, **hardware** and **robotics**.
 
 ```python
 class Livia:
-    nome = "Livia Mayumi"
-    foco = ["estudar", "programar", "jogar"]
-    status = "em constante evolução"
+    name = "Livia Mayumi"
+    loves = ["games", "computer networks", "hardware", "robotics"]
+    status = "always learning"
 ```
 
 </td>
@@ -66,22 +63,6 @@ class Livia:
 
 <br/>
 
-## 🎮 Player profile
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center"><img src="assets/konata-pc.png" width="260" /><br/><sub><b>modo estudo: ativado</b></sub></td>
-<td align="center"><img src="assets/cat-gamer.gif" width="260" /><br/><sub><b>modo game: ativado</b></sub></td>
-<td align="center"><img src="assets/shark-girl.png" width="260" /><br/><sub><b>modo descanso: ativado</b></sub></td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
 ## 📊 Statistics
 
 <div align="center">
@@ -97,18 +78,8 @@ class Livia:
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=4ymoon&bg_color=0d0d0d&color=ff1a1a&line=ff1a1a&point=ffffff&area=true&area_color=8b0000&hide_border=true" />
 
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="assets/lilies.png" width="240" alt="lilies" />
-
-<br/>
+<br/><br/>
 
 <sub>🎧 <i>press start to continue...</i></sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,12&height=100&section=footer" width="100%" />
 
 </div>
