@@ -9,9 +9,9 @@
 <br/><br/>
 
 <!-- Replace the links below with your own -->
-<a href="https://www.linkedin.com/in/YOUR-USERNAME"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://instagram.com/YOUR-USERNAME"><img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://discord.com/users/YOUR-ID"><img src="https://img.shields.io/badge/DISCORD-000000?style=for-the-badge&logo=discord&logoColor=white" /></a>
+<a href="www.linkedin.com/in/livia-kimura-80755b219"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.instagram.com/4ymoon"><img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://discord.com/users/yshinymoon"><img src="https://img.shields.io/badge/DISCORD-000000?style=for-the-badge&logo=discord&logoColor=white" /></a>
 <a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
