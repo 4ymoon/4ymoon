@@ -24,14 +24,14 @@
 <tr>
 <td width="62%" valign="top">
 
-Hi! I'm **Livia Mayumi** 👋
+Hi! I'm **Shinny** 👋
 a **Systems Analysis and Development** student.
 
 I love **games**, **computer networks**, **hardware** and **robotics**.
 
 ```python
-class Livia:
-    name = "Livia Mayumi"
+class Human?:
+    name = "Shinny"
     loves = ["games", "computer networks", "hardware", "robotics"]
     status = "always learning"
 ```
